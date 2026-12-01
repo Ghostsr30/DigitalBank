@@ -29,4 +29,10 @@ public class TokenServiceTest {
         Assertions.assertFalse(token.isEmpty());
         Assertions.assertEquals("luan@gmail.com", subject);
     }
+
+    @Test
+    void emptyTokenIsInvalid(){
+        String subject = tokenService.validateToken("token-errado");
+        Assertions.assertNotNull("", subject);
+    }
 }
