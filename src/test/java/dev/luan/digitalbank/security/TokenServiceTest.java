@@ -33,6 +33,6 @@ public class TokenServiceTest {
     @Test
     void emptyTokenIsInvalid(){
         String subject = tokenService.validateToken("token-errado");
-        Assertions.assertNotNull("", subject);
+        Assertions.assertNotEquals("", subject);
     }
 }
