@@ -5,7 +5,7 @@
 [![Spring Security](https://img.shields.io/badge/Spring%20Security-JWT-green.svg?style=flat-square&logo=springsecurity)](https://spring.io/projects/spring-security)
 [![Spring Data JPA](https://img.shields.io/badge/Spring%20Data-JPA-blue.svg?style=flat-square&logo=hibernate)](https://spring.io/projects/spring-data-jpa)
 [![Swagger](https://img.shields.io/badge/Swagger-OpenAPI%203-85EA2D.svg?style=flat-square&logo=swagger)](https://swagger.io/)
-[![Database](https://img.shields.io/badge/Database-H2%20In--Memory-lightblue.svg?style=flat-square&logo=h2)](https://www.h2database.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-%2026.10.0---lightblue.svg?style=flat-square&logo=mysql)](https://www.MySQL.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 A robust, enterprise-grade RESTful Banking API developed in **Java 21** and **Spring Boot**, simulating the core financial operations of a modern digital bank.
@@ -320,11 +320,9 @@ Base URL: `http://localhost:8080`
 
 The application will start on port `8080`.
 
-### Database Console (H2)
-* **URL:** `http://localhost:8080/h2-console`
-* **JDBC URL:** `jdbc:h2:mem:bankdb`
-* **User:** `sa`
-* **Password:** *(empty)*
+### Database Console (MySQL)
+* **JDBC URL:** `jdbc:mysql://localhost:3306/digitalbank?createDatabaseIfNotExist=true`
+* **User:** `root`
 
 ---
 
